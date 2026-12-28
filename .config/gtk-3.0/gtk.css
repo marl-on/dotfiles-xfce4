@@ -41,21 +41,7 @@ border-radius: 0px;
  border-radius: 0;
 } 
 
-/*
-.tasklist image {
 
-background: rgba(255, 0, 0, 0);
-
--gtk-icon-transform: scale(0);
-
-}
-
-.tasklist label {
-
-margin: 0px 0px 0px -23px;
-
-}
-*/
 * {
 	-ThunarAbstractIconView-row-spacing: 10;
 	-ThunarAbstractIconView-column-spacing: 20;

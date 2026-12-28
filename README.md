@@ -1,70 +1,38 @@
-# Dotfiles y configuración para Fedora Linux
+# Mis dotfiles para XFCE Linux
 
-Este repositorio lo he hecho con el propósito de compartir mis archivos para personalizar y configurar mi entorno de escritorio XFCE, especialmente usando la distribución de Fedora. También lo usare como un manual de como preparar y configurar mi entorno Fedora cuando haya cambiado de OS y quiera volver a utilizarlo.
-
-#### Agradecimiento
-
-Gracias a [rejarevaldy](https://github.com/rejarevaldy) porque este tema está fuertemente basado en su tema Lifeless para el entorno de escritorio XFCE y por proveer archivos que sirvieron como base para trabajar en mi propio tema.  
-Para más temas visitar su [Repositorio](https://https://github.com/rejarevaldy/dotfiles).
+¡Hola! Estos son los archivos de configuración que utilizo para mi sistema Linux con Fedora, entorno de escritorio XFCE y algunas de las aplicaciones que uso.
 
 ## Contenido
 
 * [1. Información del Sistema](#información-del-sistema)
-* [2. Capturas](#capturas)
-* [3. Dotfiles y archivos](#dotfiles-y-archivos)
-* [4. Fuentes](#fuentes)
-* [5. Tema](#tema)
+* [2. Archivos del Repositorio](#dotfiles-y-archivos)
+* [3. Capturas](#capturas)
 
 ## Información del Sistema
 
 - **SO**: Fedora
 - **Shell**: Zsh
 - **Entorno de Escritorio**: [XFCE4](https://xfce.org/)
-- **Panel**: XFCE-Panel
-- **Fuente**: [Inconsolata](https://fonts.google.com/specimen/Inconsolata)
-- **Fuente Monoespaciada**: JetBrains Mono
+- **Panel**: XFCE4-Panel
+- **Fuente**: [Iosevka Nerd Font](https://copr.fedorainfracloud.org/coprs/aquacash5/nerd-fonts/package/iosevka-nerd-fonts/)
 - **Editor de Texto:** [Helix](https://github.com/helix-editor/helix)
-- **IDE**: [Visual Studio Code](https://github.com/Microsoft/vscode)
+- **IDE**: [VSCodium](https://vscodium.com/)
 - **Navegador**: [Firefox](https://github.com/mozilla)
-- **Tema Gestor de ventanas**: [Fluent Dark](https://github.com/vinceliuice/Fluent-gtk-theme)
-- **Tema GTK**: [Graphite](https://github.com/vinceliuice/Graphite-gtk-theme)
-- **Iconos**: [Papirus](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme)
-- **Terminal**: [Terminator](https://gnome-terminator.org/)
+- **Tema GTK y Gestor de ventanas**: [Qogir Dark](https://github.com/vinceliuice/Qogir-theme)
+- **Iconos**: [Colloid Teal Dark](https://github.com/vinceliuice/Colloid-icon-theme)
+- **Terminal**: [kitty](https://sw.kovidgoyal.net/kitty/)
 
-## Capturas
-![Escritorio](capturas/desktop.png)
-![Escritorio con Ventanas y Fastfetch](capturas/fastfetch.png)
+## Archivos del Repositorio
 
-## Dotfiles y archivos
-
-Estos son los archivos incluídos en este repositorio:
-- Tema GTK: Graphite Dark
-- Tema para Gestor de ventanas: Fluent Dark
-- Iconos (Folders de color gris): Papirus, Papirus Dark, Papirus Light
+Estos son los archivos incluidos en este repositorio:
+- Tema GTK y Gestor de Ventanas: Qogir Dark
+- Iconos: Colloid Teal Dark
 - Configuración para interfaces GTK3-0 
-- Configuración y temas para terminator
+- Configuración para kitty
 - Configuración para perfil de panel XFCE
 - Configuración para Fastfetch
 - Fondos de pantalla
 
-## Fuentes
-
-```
-sudo dnf install levien-inconsolata-fonts
-sudo dnf install jetbrains-mono-fonts-all
-```
-
-## Tema
-
-En mi experiencia, dependiendo del orden de la personlización de los elementos de XFCE4 (Ventanas, barras de título e ícono) pueden no aplicarse como esperado.   Este es el orden que me funcionó:
-
-### Menú Apariencia
-1.  Apartado de Estilo y aplicar Graphite-dark
-2.  Apartado de Iconos y aplicar Papirus-Dark
-3.  Apartado de Letra, en Fuente predeterminada aplicar Inconsolata Regular 11pt
-4.  Apartado de Letra, en Fuente monoespaciada aplicar JetBrains Mono Regular 10pt
-
-### Gestor de ventanas
-1.  En Estilo, luego Tema y aplicar Fluent-Dark
-2.  En Estilo, en Tipografía del título aplicar Inconsolata Regular 11pt
-3.  En Estilo, en Alineación del título escoger Izquierda y en distribución de los botones colocar menú, título, minimizar, maximizar y cerrar.
+## Capturas
+![Escritorio](capturas/escritorio.png)
+![Escritorio con Ventanas y Fastfetch](capturas/fastfetch.png)
